@@ -1,0 +1,59 @@
+header{
+    background-color: rgb(255, 0, 0);
+    color: white;
+    font-size: 200%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 10px;
+    display: block;
+    height: 200%;
+
+}
+header h1{
+    padding-top: 1%;
+    padding-bottom: 1%;
+}
+article{ margin-right: 20%;
+    margin-left: 1%;
+    margin-top: 5%;
+    margin-bottom: 5%; 
+    background-color: rgb(255, 0, 0);
+   border-radius: 10px;
+   color: aliceblue;
+
+}
+article h2{
+    padding-top: 2%;
+    padding-right: 2%;
+    padding-left: 2%;
+}
+article P{
+    padding-top: 2%;
+    padding-right: 2%;
+    padding-left: 2%;
+    padding-bottom: 2%;
+}
+footer{
+     background-color: rgb(255, 0, 0);
+     text-align: center;
+     color: aliceblue;
+     font-family: 'Courier New', Courier, monospace;
+     font-size: 150%;
+}
+main{display: flex;
+    align-items: center; 
+    justify-content: space-between;}
+main img{
+     margin-left: 0%; 
+     width:400% ;
+     height: 400%;
+     border-radius: 10px;
+}
+a{text-decoration: none;
+color: white;}
+body{
+    background-color: black;
+}
+aside{
+    margin-right: 20%;
+    
+}
